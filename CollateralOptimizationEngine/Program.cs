@@ -7,7 +7,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        OptimizationVersion version = OptimizationVersion.V4;
+        OptimizationVersion version = OptimizationVersion.V3;
         
         string rootPath = "/home/noslen/CDI/Projects/CollateralOptimizationEngine/CollateralOptimizationEngine";
         
