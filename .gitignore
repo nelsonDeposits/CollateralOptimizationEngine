@@ -1,0 +1,63 @@
+# ============================================================
+# .gitignore - Collateral Optimization Engine (C# / .NET 10)
+# ============================================================
+
+# ---------- Fichiers de compilation .NET ----------
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Ll]og/
+[Ll]ogs/
+x64/
+x86/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.binlog
+*.tmp
+*.log
+*.rsuser
+*.nupkg
+*.snupkg
+TestResults/
+artifacts/
+
+# ---------- NuGet ----------
+packages/
+project.lock.json
+project.fragment.lock.json
+*.nuget.props
+*.nuget.targets
+
+# ---------- Visual Studio ----------
+.vs/
+*.user
+*.suo
+*.userprefs
+*.sln.docstates
+*.sln.DotSettings.user
+
+# ---------- JetBrains Rider / IntelliJ ----------
+.idea/
+*.iml
+
+# ---------- VS Code ----------
+.vscode/
+
+# ---------- Systeme d'exploitation ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+
+# ============================================================
+# Fichiers a NE PAS ignorer (a conserver dans le depot) :
+#   - CollateralOptimizationEngine.sln
+#   - CollateralOptimizationEngine.csproj
+#   - Inputs/      (donnees CSV)
+#   - Outputs/     (resultats JSON, sauf si vous preferez les exclure)
+#   - README.md
+# ============================================================
