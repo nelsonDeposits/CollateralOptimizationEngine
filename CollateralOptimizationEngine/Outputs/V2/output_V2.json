@@ -70,7 +70,8 @@
           "EconomicCost": 0.0002
         }
       ]
-    }
+    },
+    "TotalEconomicCost": 0
   },
   {
     "CollateralRequirement": {
@@ -141,7 +142,8 @@
           "EconomicCost": 0.0002
         }
       ]
-    }
+    },
+    "TotalEconomicCost": 0
   },
   {
     "CollateralRequirement": {
@@ -216,6 +218,7 @@
           "EconomicCost": 0.0002
         }
       ]
-    }
+    },
+    "TotalEconomicCost": 0
   }
 ]

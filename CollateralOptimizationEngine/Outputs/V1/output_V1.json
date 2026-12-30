@@ -63,6 +63,7 @@
           "EconomicCost": 0.0002
         }
       ]
-    }
+    },
+    "TotalEconomicCost": 0
   }
 ]
